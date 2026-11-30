@@ -7,7 +7,7 @@ exerpt: |
 
   Benjamin Boileux, CEO d'Ocobo, partage les fondations à poser, les cas d'usage à ROI immédiat et une roadmap en 4 phases pour ne pas brûler les étapes.
 read: 8 min
-image: assets/posts/ia-revops-2026-structurer-avant-automatiser/ia-revops-2026-structurer-avant-automatiser.png
+image: https://ipjmp3k0z0p479cb.public.blob.vercel-storage.com/content/posts/ia-revops-2026-structurer-avant-automatiser/ia-revops-2026-structurer-avant-automatiser.png
 date: 2026-11-30
 podcastId: YKl7ltxXqx4J
 tags:
